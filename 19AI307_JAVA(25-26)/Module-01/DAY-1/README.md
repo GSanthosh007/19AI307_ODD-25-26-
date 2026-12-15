@@ -1,20 +1,5 @@
 # Ex.No:1(A) INTRODUCTION TO JAVA PROGRAMMING, DATA TYPES, VARIABLES AND OPERATORS
 
-## QUESTION:
-Lovely has mastered printing in Java, and now she wants to learn how arithmetic operators work. She’s curious about how Java can add, subtract, multiply, divide, and find remainders of two numbers.
-
-Write a Java program that:
-
-Accepts two integer numbers from the user.
-
-Demonstrates all 5 arithmetic operations:
-
-Addition (+)
-
-Subtraction (-)
-
-Multiplication (*)
-
 Division (/)
 
 Modulus (%)
@@ -40,4 +25,39 @@ To write a Java program that reads two integer numbers from the user and perform
  ```
 /*
 Program to implement variables and Operators using Java
-Developed by: SANJAY S
+Developed by: Santhosh G
+RegisterNumber:  212223040152
+*/
+```
+
+## Sourcecode.java:
+```
+import java.util.Scanner;
+
+public class ArithmeticOperations {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int num1 = sc.nextInt();
+        int num2 = sc.nextInt();
+
+        System.out.println("Sum = " + (num1 + num2));
+        System.out.println("Difference = " + (num1 - num2));
+        System.out.println("Product = " + (num1 * num2));
+        System.out.println("Quotient = " + (num1 / num2));
+        System.out.println("Remainder = " + (num1 % num2));
+
+        sc.close();
+    }
+}
+```
+## OUTPUT:
+
+<img width="677" height="448" alt="Screenshot 2026-07-16 110529" src="https://github.com/user-attachments/assets/8b8e531d-e2be-44e6-8047-a504f3b650b6" />
+
+
+
+
+
+## RESULT:
+Therefore the program has been executed successfully.
